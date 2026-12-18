@@ -1,0 +1,12 @@
+# Parâmetros físicos fixos (Plano.md §0)
+g: 9.81            # m/s^2
+k: 0.005           # m^-1  (k = c/m, arrasto quadrático)
+k_lin: 0.12        # s^-1  (arrasto linear, só para o Extra C)
+v0: 30.0           # m/s
+theta_deg: 50.0    # graus
+x0: 0.0
+y0: 0.0
+early_window: 1.5  # s, janela de treino "early" (R3)
+gap: [1.5, 2.5]    # s, lacuna do regime R2
+seeds: [0, 1, 2, 3, 4]
+n_eval: 400        # nº de pontos da grelha de avaliação em [0, T_true]

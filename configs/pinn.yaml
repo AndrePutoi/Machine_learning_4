@@ -1,0 +1,16 @@
+hidden: 64
+layers: 4
+lr: 0.002
+lr_final_factor: 0.02   # lr decai exponencialmente até lr*factor
+epochs_adam: 3000
+lbfgs_iters: 150
+n_colloc: 200
+lambda_phys: 1.0
+lambda_ic: 10.0         # só usado se hard_ic=false
+hard_ic: true
+data_scale: 0.1         # m; escala do erro de dados na loss (independente de sigma)
+t_ext_factor: 1.0       # T_ext = factor * T_s  (T_s = 2 v0 sin(theta)/g)
+k_init_factor: 10.0     # inverso: k0 = factor * k_real
+# Só no modo inverso (k/v0/θ treináveis): evita mínimo local quando k0 = 10·k (ver RELATORIO_DEBUG.md)
+inv_phys_warmup: 0.3    # λ_phys sobe linearmente 0 → λ nas primeiras 30 % das épocas Adam
+inv_lr_param_mult: 10.0 # lr ×10 para log k, v0, θ

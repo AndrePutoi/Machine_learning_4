@@ -1,0 +1,21 @@
+# Regimes de dados (idênticos para todos os modelos)
+R1:
+  desc: "Denso e limpo"
+  n_pts: 200
+  sigma: 0.0
+  t_max: null        # null => até ao fim do voo T
+  gap: null
+R2:
+  desc: "Esparso, ruidoso e com lacuna"
+  n_pts: 15
+  sigma: 0.2
+  sigmas: [0.05, 0.2, 0.5]
+  t_max: null
+  gap: [1.5, 2.5]
+R3:
+  desc: "Só janela inicial (extrapolação)"
+  n_pts: 20
+  sigma: 0.2
+  t_max: 1.5         # s
+  gap: null
+noise_levels: [0.0, 0.05, 0.2, 0.5, 1.0]
